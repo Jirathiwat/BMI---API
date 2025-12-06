@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โปรแกรมคำนวณ BMI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>BMI Calculator</h1>
+        <p>เช็คเกณฑ์วัดค่าดัชนีมวลกาย</p>
+
+        <div class="input-group">
+            <label>น้ำหนัก (kg)</label>
+            <input type="number" id="weight" placeholder="เช่น 65">
+        </div>
+
+        <div class="input-group">
+            <label>ส่วนสูง</label>
+            <div class="row">
+                <input type="number" id="height" placeholder="เช่น 170">
+                <select id="unit">
+                    <option value="cm">ซม.</option>
+                    <option value="m">เมตร</option>
+                </select>
+            </div>
+        </div>
+
+        <button onclick="calculate()" id="btn-cal">คำนวณทันที</button>
+
+        <div id="result" class="result-card" style="display: none;">
+            <small>ค่า BMI ของคุณคือ</small>
+            <h2 id="bmi-value">0.00</h2>
+            <p id="bmi-text">ปกติ</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
